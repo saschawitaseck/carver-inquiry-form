@@ -1,0 +1,102 @@
+.carver-inquiry-form {
+	--carver-ink: #1c1915;
+	--carver-muted: #5c564c;
+	--carver-line: #d9d1c3;
+	--carver-paper: #f7f3ec;
+	--carver-accent: #3e4a3a;
+	max-width: 36rem;
+	color: var(--carver-ink);
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+.carver-inquiry-form__form {
+	background: var(--carver-paper);
+	border: 1px solid var(--carver-line);
+	padding: 1.25rem 1.25rem 0.5rem;
+}
+
+.carver-inquiry-form__field {
+	margin: 0 0 1rem;
+}
+
+.carver-inquiry-form__field label {
+	display: block;
+	margin-bottom: 0.35rem;
+	font-family: system-ui, sans-serif;
+	font-size: 0.95rem;
+}
+
+.carver-inquiry-form__field input[type="text"],
+.carver-inquiry-form__field input[type="email"],
+.carver-inquiry-form__field input[type="tel"],
+.carver-inquiry-form__field input[type="date"],
+.carver-inquiry-form__field input[type="number"],
+.carver-inquiry-form__field textarea {
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.55rem 0.65rem;
+	border: 1px solid var(--carver-line);
+	background: #fff;
+	color: var(--carver-ink);
+	font: inherit;
+}
+
+.carver-inquiry-form__field input:focus,
+.carver-inquiry-form__field textarea:focus,
+.carver-inquiry-form__actions button:focus {
+	outline: 2px solid var(--carver-accent);
+	outline-offset: 2px;
+}
+
+.carver-inquiry-form__consent label {
+	display: flex;
+	gap: 0.5rem;
+	align-items: flex-start;
+	font-family: system-ui, sans-serif;
+	font-size: 0.9rem;
+	color: var(--carver-muted);
+}
+
+.carver-inquiry-form__actions button {
+	background: var(--carver-accent);
+	color: #fff;
+	border: 0;
+	padding: 0.7rem 1.1rem;
+	font-family: system-ui, sans-serif;
+	font-size: 1rem;
+	cursor: pointer;
+}
+
+.carver-inquiry-form__availability,
+.carver-inquiry-form__status,
+.carver-inquiry-form__notice {
+	display: block;
+	margin-top: 0.4rem;
+	font-family: system-ui, sans-serif;
+	font-size: 0.9rem;
+}
+
+.carver-inquiry-form__notice--error,
+.carver-inquiry-form__status.is-error {
+	color: #7a2e2e;
+}
+
+.carver-inquiry-form__hp {
+	position: absolute;
+	left: -10000px;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.carver-inquiry-form-editor {
+	border: 1px dashed #c8c0b2;
+	padding: 1rem;
+	background: #f7f3ec;
+}
+
+@media (max-width: 480px) {
+	.carver-inquiry-form__form {
+		padding: 1rem 0.85rem 0.35rem;
+	}
+}

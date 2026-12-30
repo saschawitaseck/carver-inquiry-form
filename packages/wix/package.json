@@ -1,0 +1,38 @@
+{
+  "name": "carver-inquiry-form-wix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site widget that collects local-business inquiries and can forward them to Carver.",
+  "license": "Apache-2.0",
+  "author": "Sascha Witaseck",
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/inquiry.test.ts",
+    "lint": "tsc --noEmit",
+    "dev": "wix app dev",
+    "build": "wix app build",
+    "preview": "wix app preview",
+    "release": "wix app release",
+    "generate": "wix app generate"
+  },
+  "dependencies": {
+    "@wix/custom-extensions": "^1.0.15",
+    "@wix/dashboard": "^1.4.0",
+    "@wix/data": "^1.0.0",
+    "@wix/design-system": "^1.0.0",
+    "@wix/editor": "^1.1113.0",
+    "@wix/essentials": "^1.0.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@wix/cli": "^1.0.0",
+    "@wix/cli-zero-config-flow": "^1.0.0",
+    "typescript": "^5.6.3"
+  }
+}

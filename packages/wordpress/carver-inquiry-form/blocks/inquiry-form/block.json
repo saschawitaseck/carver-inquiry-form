@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "carver-inquiry-form/inquiry-form",
+	"title": "Inquiry Form",
+	"category": "widgets",
+	"icon": "email-alt",
+	"description": "Collect a service request, preferred date, and contact details, and show whether that date is unavailable.",
+	"keywords": [ "inquiry", "form", "availability" ],
+	"textdomain": "carver-inquiry-form",
+	"supports": {
+		"html": false,
+		"align": [ "wide" ]
+	},
+	"editorScript": "file:./editor.js",
+	"render": "file:./render.php"
+}

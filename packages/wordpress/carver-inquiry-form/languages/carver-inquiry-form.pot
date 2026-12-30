@@ -1,0 +1,351 @@
+# Copyright (C) 2026 Sascha Witaseck
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-30T09:16:36+00:00\n"
+"Project-Id-Version: Carver Inquiry Form 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/carver-inquiry-form\n"
+"X-Domain: carver-inquiry-form\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: carver-inquiry-form.php:3
+msgid "Carver Inquiry Form"
+msgstr ""
+
+#. Description of the plugin
+#: carver-inquiry-form.php:4
+msgid "Inquiry form for local businesses, with a date availability check, local storage, email notice, and optional forwarding to Carver."
+msgstr ""
+
+#. Author of the plugin
+#: carver-inquiry-form.php:8
+msgid "Sascha Witaseck"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:33
+#: includes/class-carver-inquiry-form-admin.php:34
+#: includes/class-carver-inquiry-form-admin.php:116
+msgid "Inquiry Form"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:84
+msgid "The Carver webhook must be a public HTTPS URL. The previous value was kept."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:117
+msgid "Add the Inquiry Form block to a page, or paste the shortcode [carver_inquiry_form]. Inquiries are stored under Inquiries and emailed to the address below. A Carver connection is optional."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:122
+msgid "Notification email"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:125
+msgid "Leave blank to use the site admin email."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:129
+msgid "Date field label"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:132
+msgid "Leave blank to use Preferred date. A salon might use Appointment date, and a plumber might use Visit date."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:136
+msgid "Optional fields"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:141
+msgid "Show phone"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:145
+msgid "Show party size or quantity"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:149
+msgid "Show budget"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:153
+msgid "Show message"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:156
+msgid "Name, email, service wanted, and the date stay on the form. Hidden optional fields are not stored."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:160
+msgid "Unavailable dates"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:163
+msgid "One date per line, as YYYY-MM-DD. Visitors still see the form on an unavailable date, and the inquiry is marked unavailable."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:167
+msgid "Thank-you message"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:173
+#: includes/class-carver-inquiry-form-admin.php:231
+msgid "Carver"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:177
+msgid "Forward each new inquiry to Carver"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:179
+msgid "Leave this off to keep inquiries only in WordPress and email. Nothing is sent to Carver until a webhook URL is saved and this box is checked."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:183
+msgid "Carver webhook URL"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:186
+msgid "HTTPS only. The plugin sends the inquiry fields as JSON. It does not load scripts or images from Carver."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:190
+msgid "Webhook secret"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:197
+msgid "A secret is saved. Leave this blank to keep it."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:199
+msgid "Optional. Sent as an Authorization Bearer header."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:205
+msgid "Remove the saved secret"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:225
+#: includes/class-carver-inquiry-form-store.php:28
+msgid "Inquiry"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:226
+msgid "Service"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:227
+msgid "Date"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:228
+msgid "Party size or quantity"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:229
+#: includes/class-carver-inquiry-form-form.php:103
+msgid "Email"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:230
+msgid "Availability"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:232
+msgid "Received"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-admin.php:253
+msgid "Inquiry details"
+msgstr ""
+
+#. translators: 1: visitor name, 2: preferred date
+#: includes/class-carver-inquiry-form-delivery.php:33
+#, php-format
+msgid "Inquiry from %1$s for %2$s"
+msgstr ""
+
+#. translators: %s: visitor name
+#: includes/class-carver-inquiry-form-delivery.php:106
+#, php-format
+msgid "Name: %s"
+msgstr ""
+
+#. translators: %s: visitor name
+#: includes/class-carver-inquiry-form-delivery.php:107
+#, php-format
+msgid "Email: %s"
+msgstr ""
+
+#. translators: %s: email address
+#: includes/class-carver-inquiry-form-delivery.php:108
+#, php-format
+msgid "Phone: %s"
+msgstr ""
+
+#. translators: %s: field value, or Not given
+#: includes/class-carver-inquiry-form-delivery.php:108
+#: includes/class-carver-inquiry-form-delivery.php:112
+#: includes/class-carver-inquiry-form-delivery.php:113
+msgid "Not given"
+msgstr ""
+
+#. translators: %s: service wanted
+#: includes/class-carver-inquiry-form-delivery.php:109
+#, php-format
+msgid "Service: %s"
+msgstr ""
+
+#. translators: %s: service wanted
+#: includes/class-carver-inquiry-form-delivery.php:110
+#, php-format
+msgid "Date: %s"
+msgstr ""
+
+#. translators: %s: preferred date
+#: includes/class-carver-inquiry-form-delivery.php:111
+#, php-format
+msgid "Date status: %s"
+msgstr ""
+
+#. translators: %s: availability label
+#: includes/class-carver-inquiry-form-delivery.php:112
+#, php-format
+msgid "Party size or quantity: %s"
+msgstr ""
+
+#. translators: %s: field value, or Not given
+#: includes/class-carver-inquiry-form-delivery.php:113
+#, php-format
+msgid "Budget: %s"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-delivery.php:115
+msgid "No message."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:68
+#: includes/class-carver-inquiry-form-form.php:323
+msgid "Thank you. Your inquiry has been received and the business will reply by email."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:75
+msgid "This date is available."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:76
+msgid "This date is unavailable. You can still send the inquiry and the business will reply."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:77
+msgid "Enter a valid date."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:78
+msgid "The inquiry could not be sent. Check the highlighted fields and try again."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:93
+msgid "Website"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:98
+msgid "Your name"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:109
+msgid "Phone (optional)"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:115
+msgid "Service wanted"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:127
+msgid "Party size or quantity (optional)"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:134
+msgid "Budget (optional)"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:141
+msgid "Message (optional)"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:149
+msgid "I agree that this business may use these details to reply to this inquiry."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:154
+msgid "Send inquiry"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-form.php:328
+msgid "The inquiry could not be sent. Check the fields and try again."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-plugin.php:95
+msgid "Preferred date"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-privacy.php:34
+msgid "When a visitor sends the inquiry form, the site stores the name, email address, phone number, service wanted, preferred date, party size or quantity, budget, and message. The site owner receives the same details by email. If the site owner has turned on the optional Carver connection, those details are also sent to the Carver webhook URL saved in the plugin settings. Inquiries stay in WordPress until an administrator deletes them."
+msgstr ""
+
+#: includes/class-carver-inquiry-form-privacy.php:47
+#: includes/class-carver-inquiry-form-privacy.php:61
+#: includes/class-carver-inquiry-form-privacy.php:95
+#: includes/class-carver-inquiry-form-store.php:27
+msgid "Inquiries"
+msgstr ""
+
+#: includes/class-carver-inquiry-form-rest.php:81
+msgid "The form expired. Reload the page and try again."
+msgstr ""
+
+#. translators: 1: visitor name, 2: preferred date
+#: includes/class-carver-inquiry-form-store.php:59
+#, php-format
+msgid "%1$s — %2$s"
+msgstr ""
+
+#: blocks/inquiry-form/editor.js:9
+msgid "Inquiry form"
+msgstr ""
+
+#: blocks/inquiry-form/editor.js:13
+msgid "Visitors enter a service, a preferred date, and contact details. Unavailable dates, optional fields, and the optional Carver connection are set under Settings → Inquiry Form."
+msgstr ""
+
+#: blocks/inquiry-form/block.json
+msgctxt "block title"
+msgid "Inquiry Form"
+msgstr ""
+
+#: blocks/inquiry-form/block.json
+msgctxt "block description"
+msgid "Collect a service request, preferred date, and contact details, and show whether that date is unavailable."
+msgstr ""
+
+#: blocks/inquiry-form/block.json
+msgctxt "block keyword"
+msgid "inquiry"
+msgstr ""
+
+#: blocks/inquiry-form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: blocks/inquiry-form/block.json
+msgctxt "block keyword"
+msgid "availability"
+msgstr ""

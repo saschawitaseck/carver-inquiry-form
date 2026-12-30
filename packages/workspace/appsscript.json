@@ -1,0 +1,50 @@
+{
+  "timeZone": "America/New_York",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/gmail.addons.execute",
+    "https://www.googleapis.com/auth/gmail.addons.current.message.readonly",
+    "https://www.googleapis.com/auth/script.external_request"
+  ],
+  "urlFetchWhitelist": [
+    "https://ingest.example.com/carver/"
+  ],
+  "addOns": {
+    "common": {
+      "name": "Carver Inquiry Reader",
+      "logoUrl": "https://lh3.googleusercontent.com/carver-inquiry-reader-logo",
+      "homepageTrigger": {
+        "runFunction": "onHomepage",
+        "enabled": true
+      },
+      "layoutProperties": {
+        "primaryColor": "#3e4a3a",
+        "secondaryColor": "#8a8175"
+      },
+      "universalActions": [
+        {
+          "label": "Settings",
+          "runFunction": "openSettings"
+        },
+        {
+          "label": "About",
+          "runFunction": "openAbout"
+        },
+        {
+          "label": "Support",
+          "runFunction": "openSupport"
+        }
+      ],
+      "useLocaleFromApp": false
+    },
+    "gmail": {
+      "contextualTriggers": [
+        {
+          "unconditional": {},
+          "onTriggerFunction": "onGmailMessage"
+        }
+      ]
+    }
+  }
+}

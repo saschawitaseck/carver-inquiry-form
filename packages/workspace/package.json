@@ -1,0 +1,12 @@
+{
+  "name": "carver-inquiry-reader",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gmail add-on that lays out local-business inquiry details from the open message.",
+  "license": "Apache-2.0",
+  "author": "Sascha Witaseck",
+  "scripts": {
+    "test": "node --test tests/parser.test.js tests/webhook.test.js",
+    "lint": "node --check --input-type=commonjs < Parser.gs && node --check --input-type=commonjs < Webhook.gs && node --check --input-type=commonjs < Code.gs && node --check --input-type=commonjs < Cards.gs"
+  }
+}

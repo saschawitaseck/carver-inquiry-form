@@ -1,0 +1,27 @@
+{
+  "name": "Carver Inquiry Form",
+  "version": "1.0.0",
+  "description": "Collect local-business inquiries, check unavailable dates, and optionally forward each inquiry to Carver.",
+  "pricing": "free",
+  "permissions": [
+    "WIX_DATA.MANAGE"
+  ],
+  "extensions": [
+    {
+      "type": "CUSTOM_ELEMENT",
+      "name": "Carver Inquiry Form",
+      "tagName": "carver-inquiry-form"
+    },
+    {
+      "type": "DASHBOARD_PAGE",
+      "name": "Inquiries",
+      "routePath": "inquiries"
+    },
+    {
+      "type": "DATA_COLLECTIONS",
+      "collections": ["inquiries", "unavailable-dates", "settings"]
+    }
+  ],
+  "standalone": true,
+  "carverConnection": "optional webhook URL saved in the dashboard"
+}
