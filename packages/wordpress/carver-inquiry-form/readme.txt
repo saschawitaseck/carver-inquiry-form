@@ -25,6 +25,9 @@ Carver is an optional connection. If the owner saves an HTTPS webhook URL and tu
 This plugin can contact Carver, and only after the site owner saves a webhook URL and enables forwarding under Settings → Inquiry Form.
 
 * Service: Carver
+* Website: Carver is the all-in-one platform for local businesses: [Carver](https://meetcarver.com/)
+* Terms of service: [Carver Terms of service](https://meetcarver.com/terms)
+* Privacy policy: [Carver Privacy notice](https://meetcarver.com/privacy)
 * What is sent: the inquiry name, email, phone, service wanted, preferred date, party size or quantity, budget, message, whether the date was unavailable, and the site URL
 * When: once, when a visitor submits the form and forwarding is enabled
 * The webhook URL is chosen by the site owner. This plugin does not include a default Carver address.
